@@ -1,0 +1,283 @@
+{
+  "day": "2026-12-07",
+  "ops": [
+    {
+      "decision_key": "x01",
+      "group": "tasks",
+      "idempotency_key": "90c7a57ba778fd5c7f755280b8bf611b7b44fbd5c0680ff2d815244398fc4e36",
+      "op_id": "op-90c7a57ba778",
+      "op_key": "create_task|tsk-c2e1cc52fa4fd719",
+      "payload": {
+        "account_id": "e-01",
+        "event_id": "x01",
+        "evidence_event_ids": [
+          "src-x01"
+        ],
+        "opened_on": "2026-12-07",
+        "owner_id": "rep_amara",
+        "priority": "high",
+        "reason": "crm_owner",
+        "task_key": "tsk-c2e1cc52fa4fd719"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "x01",
+        "src-x01"
+      ],
+      "type": "create_task"
+    },
+    {
+      "decision_key": "x04",
+      "group": "tasks",
+      "idempotency_key": "c0453b8a399225b821f8b9e05c5c36e62f841ccf923d5088785805fe1c671965",
+      "op_id": "op-c0453b8a3992",
+      "op_key": "create_task|tsk-89d4481d8582c0c2",
+      "payload": {
+        "account_id": "e-05",
+        "event_id": "x04",
+        "evidence_event_ids": [
+          "src-x04"
+        ],
+        "opened_on": "2026-12-07",
+        "owner_id": "rep_ben",
+        "priority": "normal",
+        "reason": "inherit_parent",
+        "task_key": "tsk-89d4481d8582c0c2"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "x04",
+        "src-x04"
+      ],
+      "type": "create_task"
+    },
+    {
+      "decision_key": "x04",
+      "group": "owner:e-05",
+      "idempotency_key": "cc85f1f9626eb3d94ed9c019b98a97f5ff3b08d94994644214e8663780a49021",
+      "op_id": "op-cc85f1f9626e",
+      "op_key": "owner|e-05|rep_ben",
+      "payload": {
+        "account_id": "e-05",
+        "from_owner": "",
+        "owner_id": "rep_ben",
+        "why": "inherit_parent"
+      },
+      "requires_approval": true,
+      "source_event_ids": [
+        "x04",
+        "src-x04"
+      ],
+      "type": "update_owner"
+    },
+    {
+      "decision_key": "x05",
+      "group": "tasks",
+      "idempotency_key": "a6ffcf90054a32946f49af0cdb78e8da9e22f4c5662a0adf5d48d50362547f1a",
+      "op_id": "op-a6ffcf90054a",
+      "op_key": "create_task|tsk-d26b1b85be046c08",
+      "payload": {
+        "account_id": "e-06",
+        "event_id": "x05",
+        "evidence_event_ids": [
+          "src-x05"
+        ],
+        "opened_on": "2026-12-07",
+        "owner_id": "rep_isla",
+        "priority": "normal",
+        "reason": "territory:terr.v1:rule1",
+        "task_key": "tsk-d26b1b85be046c08"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "x05",
+        "src-x05"
+      ],
+      "type": "create_task"
+    },
+    {
+      "decision_key": "x05",
+      "group": "owner:e-06",
+      "idempotency_key": "ad3c8378c8d52cdb8bf8518f07f7873a48308c100f2476ea953ef163cc4b8add",
+      "op_id": "op-ad3c8378c8d5",
+      "op_key": "owner|e-06|rep_isla",
+      "payload": {
+        "account_id": "e-06",
+        "from_owner": "",
+        "owner_id": "rep_isla",
+        "why": "territory_assignment"
+      },
+      "requires_approval": true,
+      "source_event_ids": [
+        "x05",
+        "src-x05"
+      ],
+      "type": "update_owner"
+    },
+    {
+      "decision_key": "x07",
+      "group": "tasks",
+      "idempotency_key": "d769841b7c961220a46c5fc784ca3201b25bb7a0f0638214a1475409fe2152b4",
+      "op_id": "op-d769841b7c96",
+      "op_key": "create_task|tsk-7e4fef14027bc798",
+      "payload": {
+        "account_id": "e-08",
+        "event_id": "x07",
+        "evidence_event_ids": [
+          "src-x07"
+        ],
+        "opened_on": "2026-12-07",
+        "owner_id": "rep_amara",
+        "priority": "normal",
+        "reason": "named_account",
+        "task_key": "tsk-7e4fef14027bc798"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "x07",
+        "src-x07"
+      ],
+      "type": "create_task"
+    },
+    {
+      "decision_key": "x07",
+      "group": "owner:e-08",
+      "idempotency_key": "060020e55069fafb282508b1e7a11c23bdcbc43125d7a827f96fa1c281cc7a34",
+      "op_id": "op-060020e55069",
+      "op_key": "owner|e-08|rep_amara",
+      "payload": {
+        "account_id": "e-08",
+        "from_owner": "rep_isla",
+        "owner_id": "rep_amara",
+        "why": "named_account_mismatch"
+      },
+      "requires_approval": true,
+      "source_event_ids": [
+        "x07",
+        "src-x07"
+      ],
+      "type": "update_owner"
+    },
+    {
+      "decision_key": "x09",
+      "group": "tasks",
+      "idempotency_key": "7d85245a6b8da738e9151725e3725759ddda085825604ee5513b255619c6925f",
+      "op_id": "op-7d85245a6b8d",
+      "op_key": "append|task-pre-e-03|x09",
+      "payload": {
+        "account_id": "e-03",
+        "event_id": "x09",
+        "evidence_event_ids": [
+          "src-x09"
+        ],
+        "external": true,
+        "owner_id": "rep_ben",
+        "task_key": "task-pre-e-03"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "x09",
+        "src-x09"
+      ],
+      "type": "append_task_evidence"
+    },
+    {
+      "decision_key": "x10",
+      "group": "tasks",
+      "idempotency_key": "5b0127f24429bce785281d2c3e765c79bd26969902729399129286b043797f0f",
+      "op_id": "op-5b0127f24429",
+      "op_key": "append|tsk-c2e1cc52fa4fd719|x10",
+      "payload": {
+        "account_id": "e-01",
+        "event_id": "x10",
+        "evidence_event_ids": [
+          "src-x10"
+        ],
+        "external": false,
+        "owner_id": "rep_amara",
+        "task_key": "tsk-c2e1cc52fa4fd719"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "x10",
+        "src-x10"
+      ],
+      "type": "append_task_evidence"
+    },
+    {
+      "decision_key": "x11",
+      "group": "tasks",
+      "idempotency_key": "95c08a1ea3b3ece37f47a3d075cc09e232a35895bdcfbe3118f6fa82e1e8bddf",
+      "op_id": "op-95c08a1ea3b3",
+      "op_key": "create_task|tsk-ba307de2be2af7a3",
+      "payload": {
+        "account_id": "e-09",
+        "event_id": "x11",
+        "evidence_event_ids": [
+          "src-x11"
+        ],
+        "opened_on": "2026-12-07",
+        "owner_id": "rep_dev",
+        "priority": "normal",
+        "reason": "crm_owner",
+        "task_key": "tsk-ba307de2be2af7a3"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "x11",
+        "src-x11"
+      ],
+      "type": "create_task"
+    },
+    {
+      "decision_key": "x13",
+      "group": "tasks",
+      "idempotency_key": "e3ecb08252584cba9b137cda53295c9bb9dc7107e69d94f07b0ef8236535fb5d",
+      "op_id": "op-e3ecb0825258",
+      "op_key": "append|tsk-d26b1b85be046c08|x13",
+      "payload": {
+        "account_id": "e-06",
+        "event_id": "x13",
+        "evidence_event_ids": [
+          "src-x13"
+        ],
+        "external": false,
+        "owner_id": "rep_isla",
+        "task_key": "tsk-d26b1b85be046c08"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "x13",
+        "src-x13"
+      ],
+      "type": "append_task_evidence"
+    },
+    {
+      "decision_key": "x29",
+      "group": "tasks",
+      "idempotency_key": "e9b4e63d826524d2ee746b59957a3513cf521dd0a46243c2ff1efbc7cc458911",
+      "op_id": "op-e9b4e63d8265",
+      "op_key": "create_task|tsk-b0ea3bef94671b99",
+      "payload": {
+        "account_id": "e-14",
+        "event_id": "x29",
+        "evidence_event_ids": [
+          "src-x29"
+        ],
+        "opened_on": "2026-12-07",
+        "owner_id": "rep_dev",
+        "priority": "high",
+        "reason": "crm_owner",
+        "task_key": "tsk-b0ea3bef94671b99"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "x29",
+        "src-x29"
+      ],
+      "type": "create_task"
+    }
+  ],
+  "policy_version": "routing_policy.v1",
+  "run_id": "sal-2026-12-07"
+}

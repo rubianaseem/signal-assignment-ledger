@@ -1,0 +1,341 @@
+{
+  "effects": [
+    {
+      "crm_id": "crm-00001",
+      "op_key": "create_task|tsk-c2e1cc52fa4fd719",
+      "type": "create_task"
+    },
+    {
+      "crm_id": "crm-00002",
+      "op_key": "create_task|tsk-89d4481d8582c0c2",
+      "type": "create_task"
+    },
+    {
+      "crm_id": "crm-00003",
+      "op_key": "owner|e-05|rep_ben",
+      "type": "update_owner"
+    },
+    {
+      "crm_id": "crm-00004",
+      "op_key": "create_task|tsk-d26b1b85be046c08",
+      "type": "create_task"
+    },
+    {
+      "crm_id": "crm-00005",
+      "op_key": "create_task|tsk-7e4fef14027bc798",
+      "type": "create_task"
+    },
+    {
+      "crm_id": "crm-00006",
+      "op_key": "append|task-pre-e-03|x09",
+      "type": "append_task_evidence"
+    },
+    {
+      "crm_id": "crm-00007",
+      "op_key": "append|tsk-c2e1cc52fa4fd719|x10",
+      "type": "append_task_evidence"
+    },
+    {
+      "crm_id": "crm-00008",
+      "op_key": "create_task|tsk-ba307de2be2af7a3",
+      "type": "create_task"
+    },
+    {
+      "crm_id": "crm-00009",
+      "op_key": "append|tsk-d26b1b85be046c08|x13",
+      "type": "append_task_evidence"
+    },
+    {
+      "crm_id": "crm-00010",
+      "op_key": "create_task|tsk-b0ea3bef94671b99",
+      "type": "create_task"
+    },
+    {
+      "crm_id": "crm-00011",
+      "op_key": "create_task|tsk-81afd9b0e0af4dc3",
+      "type": "create_task"
+    },
+    {
+      "crm_id": "crm-00012",
+      "op_key": "append|tsk-7e4fef14027bc798|x14",
+      "type": "append_task_evidence"
+    },
+    {
+      "crm_id": "crm-00013",
+      "op_key": "append|tsk-ba307de2be2af7a3|x15",
+      "type": "append_task_evidence"
+    },
+    {
+      "crm_id": "crm-00014",
+      "op_key": "create_task|tsk-7c9c260739fdf0bb",
+      "type": "create_task"
+    },
+    {
+      "crm_id": "crm-00015",
+      "op_key": "create_task|tsk-c377cdac121d4128",
+      "type": "create_task"
+    },
+    {
+      "crm_id": "crm-00016",
+      "op_key": "append|tsk-d26b1b85be046c08|x19",
+      "type": "append_task_evidence"
+    },
+    {
+      "crm_id": "crm-00017",
+      "op_key": "create_task|tsk-aecbfc958e629d39",
+      "type": "create_task"
+    },
+    {
+      "crm_id": "crm-00018",
+      "op_key": "append|tsk-c377cdac121d4128|x23",
+      "type": "append_task_evidence"
+    },
+    {
+      "crm_id": "crm-00019",
+      "op_key": "append|tsk-ba307de2be2af7a3|x24",
+      "type": "append_task_evidence"
+    }
+  ],
+  "idempotency": {
+    "5b0127f24429bce785281d2c3e765c79bd26969902729399129286b043797f0f": {
+      "crm_id": "crm-00007",
+      "status": "ok"
+    },
+    "774af3ef91f71c8a18b04207a74eaca2167defcaff13fa3b54ee1f33bed7e140": {
+      "crm_id": "crm-00013",
+      "status": "ok"
+    },
+    "7d85245a6b8da738e9151725e3725759ddda085825604ee5513b255619c6925f": {
+      "crm_id": "crm-00006",
+      "status": "ok"
+    },
+    "7edc02da093b2a4772dadcd586a3631f64f0ff5c97d485195c457c69b8502da8": {
+      "crm_id": "crm-00019",
+      "status": "ok"
+    },
+    "90c7a57ba778fd5c7f755280b8bf611b7b44fbd5c0680ff2d815244398fc4e36": {
+      "crm_id": "crm-00001",
+      "status": "ok"
+    },
+    "95c08a1ea3b3ece37f47a3d075cc09e232a35895bdcfbe3118f6fa82e1e8bddf": {
+      "crm_id": "crm-00008",
+      "status": "ok"
+    },
+    "a6ffcf90054a32946f49af0cdb78e8da9e22f4c5662a0adf5d48d50362547f1a": {
+      "crm_id": "crm-00004",
+      "status": "ok"
+    },
+    "bfaa79473a88a4de3bb5d313c65b5f47fc0d1e4442fc032cc1626df21adba8fb": {
+      "crm_id": "crm-00014",
+      "status": "ok"
+    },
+    "c0453b8a399225b821f8b9e05c5c36e62f841ccf923d5088785805fe1c671965": {
+      "crm_id": "crm-00002",
+      "status": "ok"
+    },
+    "c0651b29c2257da639bede86937a9ea569891d28c2bb5f525d622ba00f05a71d": {
+      "crm_id": "crm-00017",
+      "status": "ok"
+    },
+    "c584672f09f63988fa83d0e3387b950e17d0df02fb13d9bc98d0bbb88e6861d6": {
+      "crm_id": "crm-00018",
+      "status": "ok"
+    },
+    "cc85f1f9626eb3d94ed9c019b98a97f5ff3b08d94994644214e8663780a49021": {
+      "crm_id": "crm-00003",
+      "status": "ok"
+    },
+    "d3b9321ab30d0e17012e52791a69f8be62550c7f91f0eadcc6511450c90202f1": {
+      "crm_id": "crm-00012",
+      "status": "ok"
+    },
+    "d769841b7c961220a46c5fc784ca3201b25bb7a0f0638214a1475409fe2152b4": {
+      "crm_id": "crm-00005",
+      "status": "ok"
+    },
+    "d91a7b3ce1143d6df0e0678f4ea9d7818eb63041f419fde9b0bf775be161885d": {
+      "crm_id": "crm-00015",
+      "status": "ok"
+    },
+    "dd9713e31ea5f7ba3e393556179220c2d59cf075cfde9497da3aaedaf618c404": {
+      "crm_id": "crm-00016",
+      "status": "ok"
+    },
+    "e1fc7b1e164c57981fbea161657ea6bd1bd06609be9f8e7a2d550851a6d7ff8c": {
+      "crm_id": "crm-00011",
+      "status": "ok"
+    },
+    "e3ecb08252584cba9b137cda53295c9bb9dc7107e69d94f07b0ef8236535fb5d": {
+      "crm_id": "crm-00009",
+      "status": "ok"
+    },
+    "e9b4e63d826524d2ee746b59957a3513cf521dd0a46243c2ff1efbc7cc458911": {
+      "crm_id": "crm-00010",
+      "status": "ok"
+    }
+  },
+  "owners": {
+    "e-05": "rep_ben"
+  },
+  "seq": 19,
+  "tasks": [
+    {
+      "account_id": "e-01",
+      "evidence": [
+        "src-x01",
+        "src-x10"
+      ],
+      "id": "crm-00001",
+      "opened_on": "2026-12-07",
+      "owner_id": "rep_amara",
+      "signal_ids": [
+        "x01",
+        "x10"
+      ],
+      "task_key": "tsk-c2e1cc52fa4fd719"
+    },
+    {
+      "account_id": "e-05",
+      "evidence": [
+        "src-x04"
+      ],
+      "id": "crm-00002",
+      "opened_on": "2026-12-07",
+      "owner_id": "rep_ben",
+      "signal_ids": [
+        "x04"
+      ],
+      "task_key": "tsk-89d4481d8582c0c2"
+    },
+    {
+      "account_id": "e-06",
+      "evidence": [
+        "src-x05",
+        "src-x13",
+        "src-x19"
+      ],
+      "id": "crm-00004",
+      "opened_on": "2026-12-07",
+      "owner_id": "rep_isla",
+      "signal_ids": [
+        "x05",
+        "x13",
+        "x19"
+      ],
+      "task_key": "tsk-d26b1b85be046c08"
+    },
+    {
+      "account_id": "e-08",
+      "evidence": [
+        "src-x07",
+        "src-x14"
+      ],
+      "id": "crm-00005",
+      "opened_on": "2026-12-07",
+      "owner_id": "rep_amara",
+      "signal_ids": [
+        "x07",
+        "x14"
+      ],
+      "task_key": "tsk-7e4fef14027bc798"
+    },
+    {
+      "account_id": "e-03",
+      "evidence": [
+        "src-x09"
+      ],
+      "external": true,
+      "id": "crm-00006",
+      "opened_on": "",
+      "owner_id": "rep_ben",
+      "signal_ids": [
+        "x09"
+      ],
+      "task_key": "task-pre-e-03"
+    },
+    {
+      "account_id": "e-09",
+      "evidence": [
+        "src-x11",
+        "src-x15",
+        "src-x24"
+      ],
+      "id": "crm-00008",
+      "opened_on": "2026-12-07",
+      "owner_id": "rep_dev",
+      "signal_ids": [
+        "x11",
+        "x15",
+        "x24"
+      ],
+      "task_key": "tsk-ba307de2be2af7a3"
+    },
+    {
+      "account_id": "e-14",
+      "evidence": [
+        "src-x29"
+      ],
+      "id": "crm-00010",
+      "opened_on": "2026-12-07",
+      "owner_id": "rep_dev",
+      "signal_ids": [
+        "x29"
+      ],
+      "task_key": "tsk-b0ea3bef94671b99"
+    },
+    {
+      "account_id": "e-13",
+      "evidence": [
+        "src-x28"
+      ],
+      "id": "crm-00011",
+      "opened_on": "2026-12-08",
+      "owner_id": "rep_dev",
+      "signal_ids": [
+        "x28"
+      ],
+      "task_key": "tsk-81afd9b0e0af4dc3"
+    },
+    {
+      "account_id": "e-01",
+      "evidence": [
+        "src-x17"
+      ],
+      "id": "crm-00014",
+      "opened_on": "2026-12-09",
+      "owner_id": "rep_ben",
+      "signal_ids": [
+        "x17"
+      ],
+      "task_key": "tsk-7c9c260739fdf0bb"
+    },
+    {
+      "account_id": "e-08",
+      "evidence": [
+        "src-x18",
+        "src-x23"
+      ],
+      "id": "crm-00015",
+      "opened_on": "2026-12-09",
+      "owner_id": "rep_isla",
+      "signal_ids": [
+        "x18",
+        "x23"
+      ],
+      "task_key": "tsk-c377cdac121d4128"
+    },
+    {
+      "account_id": "e-11",
+      "evidence": [
+        "src-x20"
+      ],
+      "id": "crm-00017",
+      "opened_on": "2026-12-09",
+      "owner_id": "rep_dev",
+      "signal_ids": [
+        "x20"
+      ],
+      "task_key": "tsk-aecbfc958e629d39"
+    }
+  ]
+}

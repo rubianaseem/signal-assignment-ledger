@@ -1,0 +1,15 @@
+{"account":"e-01","action":"alert","assignee":"rep_amara","day":"2026-12-07","decision_key":"x01","note_sha":"","reason":"crm_owner","steps_n":1}
+{"account":"e-02","action":"review","assignee":"","day":"2026-12-07","decision_key":"x02","note_sha":"","reason":"owner_inactive","steps_n":2}
+{"account":"e-04","action":"review","assignee":"","day":"2026-12-07","decision_key":"x03","note_sha":"","reason":"hierarchy_conflict","steps_n":2}
+{"account":"e-05","action":"alert","assignee":"rep_ben","day":"2026-12-07","decision_key":"x04","note_sha":"pii_a09bfc2ef3e39a29","reason":"inherit_parent","steps_n":2}
+{"account":"e-06","action":"alert","assignee":"rep_isla","day":"2026-12-07","decision_key":"x05","note_sha":"","reason":"territory:terr.v1:rule1","steps_n":2}
+{"account":"e-07","action":"review","assignee":"","day":"2026-12-07","decision_key":"x06","note_sha":"","reason":"no_territory","steps_n":2}
+{"account":"e-08","action":"alert","assignee":"rep_amara","day":"2026-12-07","decision_key":"x07","note_sha":"pii_c20070c3ee055998","reason":"named_account","steps_n":2}
+{"account":"e-10","action":"review","assignee":"","day":"2026-12-07","decision_key":"x08","note_sha":"","reason":"owner_inactive","steps_n":2}
+{"account":"e-03","action":"merge","assignee":"rep_ben","day":"2026-12-07","decision_key":"x09","note_sha":"","reason":"open_task_exists","steps_n":2}
+{"account":"e-01","action":"merge","assignee":"rep_amara","day":"2026-12-07","decision_key":"x10","note_sha":"","reason":"open_task_exists","steps_n":2}
+{"account":"e-09","action":"alert","assignee":"rep_dev","day":"2026-12-07","decision_key":"x11","note_sha":"pii_1681bb2938179cee","reason":"crm_owner","steps_n":1}
+{"account":"e-11","action":"review","assignee":"","day":"2026-12-07","decision_key":"x12","note_sha":"","reason":"no_eligible_rep","steps_n":2}
+{"account":"e-06","action":"merge","assignee":"rep_isla","day":"2026-12-07","decision_key":"x13","note_sha":"","reason":"open_task_exists","steps_n":2}
+{"account":"e-13","action":"defer","assignee":"rep_dev","day":"2026-12-07","decision_key":"x28","note_sha":"","reason":"over_budget","steps_n":2}
+{"account":"e-14","action":"alert","assignee":"rep_dev","day":"2026-12-07","decision_key":"x29","note_sha":"","reason":"crm_owner","steps_n":2}

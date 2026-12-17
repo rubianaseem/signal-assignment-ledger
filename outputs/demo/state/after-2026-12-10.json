@@ -1,0 +1,145 @@
+{
+  "alerts": {
+    "rep_amara|2026-12-07": 2,
+    "rep_ben|2026-12-07": 1,
+    "rep_ben|2026-12-09": 1,
+    "rep_dev|2026-12-07": 2,
+    "rep_dev|2026-12-08": 1,
+    "rep_dev|2026-12-09": 1,
+    "rep_isla|2026-12-07": 1,
+    "rep_isla|2026-12-09": 1
+  },
+  "days": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+  ],
+  "deferred": [],
+  "last": {
+    "rep_amara": [
+      "2026-12-07",
+      4
+    ],
+    "rep_ben": [
+      "2026-12-09",
+      8
+    ],
+    "rep_dev": [
+      "2026-12-09",
+      10
+    ],
+    "rep_isla": [
+      "2026-12-09",
+      9
+    ]
+  },
+  "open_tasks": {
+    "e-01": {
+      "assignee": "rep_ben",
+      "opened_on": "2026-12-09",
+      "task_key": "tsk-7c9c260739fdf0bb"
+    },
+    "e-03": {
+      "assignee": "rep_ben",
+      "opened_on": "2026-12-05",
+      "task_key": "task-pre-e-03"
+    },
+    "e-05": {
+      "assignee": "rep_ben",
+      "opened_on": "2026-12-07",
+      "task_key": "tsk-89d4481d8582c0c2"
+    },
+    "e-06": {
+      "assignee": "rep_isla",
+      "opened_on": "2026-12-07",
+      "task_key": "tsk-d26b1b85be046c08"
+    },
+    "e-08": {
+      "assignee": "rep_isla",
+      "opened_on": "2026-12-09",
+      "task_key": "tsk-c377cdac121d4128"
+    },
+    "e-09": {
+      "assignee": "rep_dev",
+      "opened_on": "2026-12-07",
+      "task_key": "tsk-ba307de2be2af7a3"
+    },
+    "e-11": {
+      "assignee": "rep_dev",
+      "opened_on": "2026-12-09",
+      "task_key": "tsk-aecbfc958e629d39"
+    },
+    "e-13": {
+      "assignee": "rep_dev",
+      "opened_on": "2026-12-08",
+      "task_key": "tsk-81afd9b0e0af4dc3"
+    },
+    "e-14": {
+      "assignee": "rep_dev",
+      "opened_on": "2026-12-07",
+      "task_key": "tsk-b0ea3bef94671b99"
+    }
+  },
+  "seen_content": [
+    "[\"e-01\",\"pricing_page\",[\"src-x01\"]]",
+    "[\"e-01\",\"pricing_page\",[\"src-x17\"]]",
+    "[\"e-01\",\"webinar\",[\"src-x10\"]]",
+    "[\"e-02\",\"pricing_page\",[\"src-x02\"]]",
+    "[\"e-03\",\"pricing_page\",[\"src-x09\"]]",
+    "[\"e-03\",\"pricing_page\",[\"src-x21\"]]",
+    "[\"e-04\",\"pricing_page\",[\"src-x03\"]]",
+    "[\"e-05\",\"pricing_page\",[\"src-x04\"]]",
+    "[\"e-06\",\"job_post\",[\"src-x19\"]]",
+    "[\"e-06\",\"pricing_page\",[\"src-x05\"]]",
+    "[\"e-06\",\"pricing_page\",[\"src-x13\"]]",
+    "[\"e-07\",\"pricing_page\",[\"src-x06\"]]",
+    "[\"e-08\",\"pricing_page\",[\"src-x07\"]]",
+    "[\"e-08\",\"trial_activation\",[\"src-x23\"]]",
+    "[\"e-08\",\"webinar\",[\"src-x14\"]]",
+    "[\"e-08\",\"webinar\",[\"src-x18\"]]",
+    "[\"e-09\",\"intent_surge\",[\"src-x15\"]]",
+    "[\"e-09\",\"job_post\",[\"src-x24\"]]",
+    "[\"e-09\",\"pricing_page\",[\"src-x11\"]]",
+    "[\"e-10\",\"pricing_page\",[\"src-x08\"]]",
+    "[\"e-10\",\"pricing_page\",[\"src-x22\"]]",
+    "[\"e-11\",\"pricing_page\",[\"src-x12\"]]",
+    "[\"e-11\",\"webinar\",[\"src-x20\"]]",
+    "[\"e-12\",\"pricing_page\",[\"src-x16\"]]",
+    "[\"e-12\",\"pricing_page\",[\"src-x25\"]]",
+    "[\"e-13\",\"pricing_page\",[\"src-x28\"]]",
+    "[\"e-14\",\"pricing_page\",[\"src-x29\"]]"
+  ],
+  "seen_ids": [
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07",
+    "x08",
+    "x09",
+    "x10",
+    "x11",
+    "x12",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x29"
+  ],
+  "seq": 10
+}

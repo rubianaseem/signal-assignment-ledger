@@ -1,0 +1,80 @@
+{
+  "held": [
+    {
+      "account_id": "e-05",
+      "from_owner": "",
+      "item_id": "owner:e-05",
+      "op_id": "op-cc85f1f9626e",
+      "to_owner": "rep_ben",
+      "why": "inherit_parent"
+    },
+    {
+      "account_id": "e-06",
+      "from_owner": "",
+      "item_id": "owner:e-06",
+      "op_id": "op-ad3c8378c8d5",
+      "to_owner": "rep_isla",
+      "why": "territory_assignment"
+    },
+    {
+      "account_id": "e-08",
+      "from_owner": "rep_isla",
+      "item_id": "owner:e-08",
+      "op_id": "op-060020e55069",
+      "to_owner": "rep_amara",
+      "why": "named_account_mismatch"
+    }
+  ],
+  "review": [
+    {
+      "account_id": "e-02",
+      "decision_key": "x02",
+      "priority": "high",
+      "reason": "owner_inactive",
+      "steps": [
+        "CRM owner rep_farid",
+        "rep_farid is inactive or not on the team"
+      ]
+    },
+    {
+      "account_id": "e-04",
+      "decision_key": "x03",
+      "priority": "normal",
+      "reason": "hierarchy_conflict",
+      "steps": [
+        "CRM owner rep_isla",
+        "parent e-03 owned by rep_ben; policy hierarchy_conflict=review"
+      ]
+    },
+    {
+      "account_id": "e-07",
+      "decision_key": "x06",
+      "priority": "high",
+      "reason": "no_territory",
+      "steps": [
+        "no CRM owner",
+        "terr.v1: no territory rule with reps matches region=APAC segment=mid_market"
+      ]
+    },
+    {
+      "account_id": "e-10",
+      "decision_key": "x08",
+      "priority": "high",
+      "reason": "owner_inactive",
+      "steps": [
+        "named account list: rep_farid (effective 2026-11-01 to open)",
+        "named owner rep_farid is inactive or unknown"
+      ]
+    },
+    {
+      "account_id": "e-11",
+      "decision_key": "x12",
+      "priority": "normal",
+      "reason": "no_eligible_rep",
+      "steps": [
+        "no CRM owner",
+        "terr.v1 rule 2 skipped: rep_dev at budget 1/1"
+      ]
+    }
+  ]
+}

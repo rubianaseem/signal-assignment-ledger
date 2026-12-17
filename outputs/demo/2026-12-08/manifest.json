@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "alert": 1,
+    "drop": 1,
+    "merge": 2,
+    "review": 1
+  },
+  "day": "2026-12-08",
+  "held_items": 1,
+  "inputs_sha256": {
+    "config/approvers.json": "05055c917672daf3fb3cf13fa8c58476905a9dced985696106357968e79a63c8",
+    "config/policy.json": "32f42c4bd1873e4477bc50de88d8a8d3d3d7784ea9d6d0eba7237b3884a4f7bd",
+    "config/team.json": "55a35ae206032977445bccbe81c1164edecb4878dd7381c530887c8be179b34f",
+    "config/territories.json": "52b3437ff1d9f9c0fb156c98cdf27437e01e46d19a0a555a8b42420c46c35a3c",
+    "data/sample_accounts.csv": "a21404591d52923d037e92ea2a4fcdaee60aa46642a9cca83283b5527d386473",
+    "data/sample_named_accounts.csv": "db7dc34aa8be1b47981cf2909fb3a3ed82b2975a00a4f5b37c69eaa54c581e12",
+    "data/sample_open_tasks.csv": "466c328c35f9fee48fabf554962ccbdd49a2b138d28acf8134d01744fa02db69",
+    "data/sample_rep_replies.csv": "35f74788de52d3d0d77df25e56465e53b12651bfb1cbe34907395b7a49226492",
+    "data/sample_signals.jsonl": "5b00f3a06c262068a9ad1f786655d3e3374341dd786ff5c94a937de05cdb390a",
+    "data/sample_snapshot_meta.json": "72c23f660cd5a74827358d4b23e264dc5324d8182a0601e5ba3cb87a2c36bbf3"
+  },
+  "ops": 4,
+  "plan_sha256": "85c3300a609fc68a286ab2537609bd2a07ce20e2549bcd9d71fbf01921bb870e",
+  "policy_version": "routing_policy.v1",
+  "run_id": "sal-2026-12-08",
+  "state_before_sha256": "30cf9a377a54d3d3db1d3132d459a867a9fa265ed70e0e4f61b67fe80e95b4c0",
+  "team_version": "team.sample.v1"
+}

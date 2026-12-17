@@ -1,0 +1,16 @@
+decision_key,day,phase,account_id,priority,action,assignee,reason,owner_change_to,note_screened
+x01,2026-12-07,intake,e-01,high,alert,rep_amara,crm_owner,,
+x02,2026-12-07,intake,e-02,high,review,,owner_inactive,,
+x03,2026-12-07,intake,e-04,normal,review,,hierarchy_conflict,,
+x04,2026-12-07,intake,e-05,normal,alert,rep_ben,inherit_parent,rep_ben,
+x05,2026-12-07,intake,e-06,normal,alert,rep_isla,territory:terr.v1:rule1,rep_isla,
+x06,2026-12-07,intake,e-07,high,review,,no_territory,,
+x07,2026-12-07,intake,e-08,normal,alert,rep_amara,named_account,rep_amara,
+x08,2026-12-07,intake,e-10,high,review,,owner_inactive,,
+x09,2026-12-07,intake,e-03,normal,merge,rep_ben,open_task_exists,,
+x10,2026-12-07,intake,e-01,normal,merge,rep_amara,open_task_exists,,
+x11,2026-12-07,intake,e-09,normal,alert,rep_dev,crm_owner,,yes
+x12,2026-12-07,intake,e-11,normal,review,,no_eligible_rep,,
+x13,2026-12-07,intake,e-06,normal,merge,rep_isla,open_task_exists,,
+x28,2026-12-07,intake,e-13,normal,defer,rep_dev,over_budget,,
+x29,2026-12-07,intake,e-14,high,alert,rep_dev,crm_owner,,

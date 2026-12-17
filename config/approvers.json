@@ -1,0 +1,41 @@
+{
+  "_note": "Named humans who may approve a day's routing plan. Agent, model and service identities are always refused. There is no auto-approve flag.",
+  "approvers": {
+    "rubia": {
+      "name": "Rubia Naseem",
+      "may_approve_held": true
+    },
+    "revops-lead": {
+      "name": "RevOps lead (example)",
+      "may_approve_held": true
+    },
+    "sdr-manager": {
+      "name": "SDR manager (example)",
+      "may_approve_held": false
+    }
+  },
+  "blocked_identities": [
+    "agent",
+    "api",
+    "automation",
+    "bot",
+    "claude",
+    "copilot",
+    "cursor",
+    "gpt",
+    "grok",
+    "integration",
+    "llm",
+    "model",
+    "n8n",
+    "revenue-signal-router",
+    "rsr",
+    "sal",
+    "service",
+    "signal-assignment-ledger",
+    "system",
+    "workflow",
+    "zapier"
+  ],
+  "approval_ttl_hours": 24
+}

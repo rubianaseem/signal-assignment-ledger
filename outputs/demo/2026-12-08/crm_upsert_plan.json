@@ -1,0 +1,97 @@
+{
+  "day": "2026-12-08",
+  "ops": [
+    {
+      "decision_key": "x28",
+      "group": "tasks",
+      "idempotency_key": "e1fc7b1e164c57981fbea161657ea6bd1bd06609be9f8e7a2d550851a6d7ff8c",
+      "op_id": "op-e1fc7b1e164c",
+      "op_key": "create_task|tsk-81afd9b0e0af4dc3",
+      "payload": {
+        "account_id": "e-13",
+        "event_id": "x28",
+        "evidence_event_ids": [
+          "src-x28"
+        ],
+        "opened_on": "2026-12-08",
+        "owner_id": "rep_dev",
+        "priority": "normal",
+        "reason": "crm_owner",
+        "task_key": "tsk-81afd9b0e0af4dc3"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "x28",
+        "src-x28"
+      ],
+      "type": "create_task"
+    },
+    {
+      "decision_key": "x14",
+      "group": "tasks",
+      "idempotency_key": "d3b9321ab30d0e17012e52791a69f8be62550c7f91f0eadcc6511450c90202f1",
+      "op_id": "op-d3b9321ab30d",
+      "op_key": "append|tsk-7e4fef14027bc798|x14",
+      "payload": {
+        "account_id": "e-08",
+        "event_id": "x14",
+        "evidence_event_ids": [
+          "src-x14"
+        ],
+        "external": false,
+        "owner_id": "rep_amara",
+        "task_key": "tsk-7e4fef14027bc798"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "x14",
+        "src-x14"
+      ],
+      "type": "append_task_evidence"
+    },
+    {
+      "decision_key": "x14",
+      "group": "owner:e-08",
+      "idempotency_key": "060020e55069fafb282508b1e7a11c23bdcbc43125d7a827f96fa1c281cc7a34",
+      "op_id": "op-060020e55069",
+      "op_key": "owner|e-08|rep_amara",
+      "payload": {
+        "account_id": "e-08",
+        "from_owner": "rep_isla",
+        "owner_id": "rep_amara",
+        "why": "named_account_mismatch"
+      },
+      "requires_approval": true,
+      "source_event_ids": [
+        "x14",
+        "src-x14"
+      ],
+      "type": "update_owner"
+    },
+    {
+      "decision_key": "x15",
+      "group": "tasks",
+      "idempotency_key": "774af3ef91f71c8a18b04207a74eaca2167defcaff13fa3b54ee1f33bed7e140",
+      "op_id": "op-774af3ef91f7",
+      "op_key": "append|tsk-ba307de2be2af7a3|x15",
+      "payload": {
+        "account_id": "e-09",
+        "event_id": "x15",
+        "evidence_event_ids": [
+          "src-x15"
+        ],
+        "external": false,
+        "owner_id": "rep_dev",
+        "task_key": "tsk-ba307de2be2af7a3"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "x15",
+        "src-x15"
+      ],
+      "type": "append_task_evidence"
+    }
+  ],
+  "policy_version": "routing_policy.v1",
+  "run_id": "sal-2026-12-08"
+}

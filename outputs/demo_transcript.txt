@@ -1,0 +1,95 @@
+signal-assignment-ledger demo (synthetic data, local mock CRM, no API key)
+
+== 2026-12-07: plan d4f14ce2f6504ded...  {"alert": 6, "defer": 1, "merge": 3, "review": 5}  held=3
+  x01                        alert       rep_amara  crm_owner
+  x02                        review      -          owner_inactive
+  x03                        review      -          hierarchy_conflict
+  x04                        alert       rep_ben    inherit_parent
+  x05                        alert       rep_isla   territory:terr.v1:rule1
+  x06                        review      -          no_territory
+  x07                        alert       rep_amara  named_account
+  x08                        review      -          owner_inactive
+  x09                        merge       rep_ben    open_task_exists
+  x10                        merge       rep_amara  open_task_exists
+  x11                        alert       rep_dev    crm_owner  [note withheld: instruction-like]
+  x12                        review      -          no_eligible_rep
+  x13                        merge       rep_isla   open_task_exists
+  x28                        defer       rep_dev    over_budget
+  x29                        alert       rep_dev    crm_owner
+  execute before approval -> REFUSED: not approved: run `python agent.py approve` with a named approver and the plan hash
+  approve as 'routing-agent' -> REFUSED: 'routing-agent' is an agent, model or service identity and can never approve
+  approved by RevOps lead (example) (named human), released: owner:e-05
+  execute: process crashed after a commit (injected); resuming from checkpoint
+  audit: 3 retries logged (two 429s with Retry-After, one timeout after commit)
+  execute: {"applied": 6, "dead_lettered": 0, "deduplicated": 1, "held_not_approved": 2, "retries": 0, "skipped_done": 3}
+  verify: {"approvals": [true, "ok (1 records)"], "audit": [true, "ok (33 records)"], "plan_matches_manifest": true}
+== 2026-12-08: plan 85c3300a609fc68a...  {"alert": 1, "drop": 1, "merge": 2, "review": 1}  held=1
+  x28                        alert       rep_dev    crm_owner
+  x01@2026-12-08T07:00:00Z   drop        -          duplicate_event_id
+  x14                        merge       rep_amara  open_task_exists
+  x15                        merge       rep_dev    open_task_exists
+  x16                        review      -          owner_inactive
+  approved by RevOps lead (example) (named human), released: none
+  execute: {"applied": 3, "dead_lettered": 0, "deduplicated": 0, "held_not_approved": 1, "retries": 0, "skipped_done": 0}
+  verify: {"approvals": [true, "ok (1 records)"], "audit": [true, "ok (10 records)"], "plan_matches_manifest": true}
+== 2026-12-09: plan a40b7cc98ebb32f5...  {"alert": 3, "merge": 1}  held=1
+  x17                        alert       rep_ben    ooo_cover
+  x18                        alert       rep_isla   crm_owner
+  x19                        merge       rep_isla   open_task_exists
+  x20                        alert       rep_dev    territory:terr.v2:rule2  [note withheld: instruction-like]
+  approved by RevOps lead (example) (named human), released: none
+  execute: {"applied": 4, "dead_lettered": 0, "deduplicated": 0, "held_not_approved": 1, "retries": 0, "skipped_done": 0}
+  verify: {"approvals": [true, "ok (1 records)"], "audit": [true, "ok (10 records)"], "plan_matches_manifest": true}
+== 2026-12-10: plan 76f6f9345ab0f77e...  {"dead_letter": 1, "drop": 2, "merge": 2, "review": 2}  held=0
+  x21                        review      -          owner_unavailable
+  x22                        review      -          owner_inactive
+  x23                        merge       rep_isla   open_task_exists
+  x24                        merge       rep_dev    open_task_exists
+  x25                        drop        -          stale
+  x26                        dead_letter -          unknown_account
+  x27                        drop        -          duplicate_content
+  approved by RevOps lead (example) (named human), released: none
+  execute: {"applied": 2, "dead_lettered": 0, "deduplicated": 0, "held_not_approved": 0, "retries": 0, "skipped_done": 0}
+  verify: {"approvals": [true, "ok (1 records)"], "audit": [true, "ok (10 records)"], "plan_matches_manifest": true}
+
+mock CRM after 4 days: 11 tasks, 0 duplicate effects, owners changed: {"e-05": "rep_ben"}
+  tsk-c2e1cc52 e-01 rep_amara  opened 2026-12-07 signals x01,x10
+  tsk-89d4481d e-05 rep_ben    opened 2026-12-07 signals x04
+  tsk-d26b1b85 e-06 rep_isla   opened 2026-12-07 signals x05,x13,x19
+  tsk-7e4fef14 e-08 rep_amara  opened 2026-12-07 signals x07,x14
+  task-pre-e-0 e-03 rep_ben    opened (pre-existing) signals x09
+  tsk-ba307de2 e-09 rep_dev    opened 2026-12-07 signals x11,x15,x24
+  tsk-b0ea3bef e-14 rep_dev    opened 2026-12-07 signals x29
+  tsk-81afd9b0 e-13 rep_dev    opened 2026-12-08 signals x28
+  tsk-7c9c2607 e-01 rep_ben    opened 2026-12-09 signals x17
+  tsk-c377cdac e-08 rep_isla   opened 2026-12-09 signals x18,x23
+  tsk-aecbfc95 e-11 rep_dev    opened 2026-12-09 signals x20
+
+replay decision x20 from its stored snapshot:
+  x20: stored alert rep_dev territory:terr.v2:rule2 -> replay IDENTICAL
+
+why-note for x20 (rep-facing, deterministic):
+  # New task: Ridgeway Energy US (synthetic)
+  
+  - Assigned to: rep_dev  (reason: territory:terr.v2:rule2)
+  - Priority: normal  | signal: webinar  | signal id: x20
+  - Evidence event ids: src-x20
+  
+  Why you got this:
+  1. no CRM owner
+  2. terr.v2 rule 2: most spare budget among rep_dev, rep_isla (ties: assigned longest ago) -> rep_dev
+  
+  Signal note withheld: it contained instruction-like text and was treated as data.
+  
+  Not yours, out of office or already working it? Reply to the alert; a person reviews every reply.
+  Generated deterministically by signal-assignment-ledger (no model).
+
+rep replies -> review items (keyword fallback; no ANTHROPIC_API_KEY used in the demo):
+  q01 not_mine         keyword_fallback  screened=False action_taken=none (review only)
+  q02 ooo              keyword_fallback  screened=False action_taken=none (review only)
+  q03 already_working  keyword_fallback  screened=False action_taken=none (review only)
+  q04 wrong_territory  keyword_fallback  screened=False action_taken=none (review only)
+  q05 other            keyword_fallback  screened=False action_taken=none (review only)
+  q06 other            screened          screened=True action_taken=none (review only)
+  q07 other            keyword_fallback  screened=False action_taken=none (review only)
+  q08 ooo              keyword_fallback  screened=False action_taken=none (review only)

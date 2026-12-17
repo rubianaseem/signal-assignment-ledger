@@ -1,0 +1,24 @@
+{
+  "held": [
+    {
+      "account_id": "e-08",
+      "from_owner": "rep_isla",
+      "item_id": "owner:e-08",
+      "op_id": "op-060020e55069",
+      "to_owner": "rep_amara",
+      "why": "named_account_mismatch"
+    }
+  ],
+  "review": [
+    {
+      "account_id": "e-12",
+      "decision_key": "x16",
+      "priority": "high",
+      "reason": "owner_inactive",
+      "steps": [
+        "CRM owner rep_farid",
+        "rep_farid is inactive or not on the team"
+      ]
+    }
+  ]
+}

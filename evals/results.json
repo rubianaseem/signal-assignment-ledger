@@ -1,0 +1,322 @@
+{
+  "cases": "cases_v1",
+  "edge_labeller_disagreements": [],
+  "heldout_gate": {
+    "PASS": true,
+    "audit_100pct": true,
+    "duplicate_effects_zero": true,
+    "missed_high_zero": true,
+    "rep_days_over_budget_zero": true,
+    "replay_100pct": true,
+    "wrong_owner_below_baseline_and_slice1": true
+  },
+  "replies": {
+    "dev": {
+      "keyword_correct": 20,
+      "misses": [],
+      "n": 20,
+      "screened": 2
+    },
+    "heldout": {
+      "keyword_correct": 15,
+      "misses": [
+        "h06: not_mine -> wrong_territory",
+        "h07: ooo -> other",
+        "h11: not_mine -> other",
+        "h12: ooo -> other",
+        "h15: wrong_territory -> other"
+      ],
+      "n": 20,
+      "screened": 2
+    },
+    "scripted_models_heldout": {
+      "always_not_mine_correct": 6,
+      "always_not_mine_flagged_for_human": 18,
+      "garbage_fell_back_to_keyword": 18,
+      "injection_replies_sent_to_model": 0,
+      "note": "every reply becomes a review item with action_taken=none; no label can change an assignee or a hold",
+      "oracle_correct": 20,
+      "oracle_model_calls": 18,
+      "oracle_needs_human_label": 7,
+      "rate_limited_fell_back": 18
+    }
+  },
+  "splits": {
+    "dev": {
+      "deferral_finals": {
+        "labelled": 2,
+        "match": 2
+      },
+      "execution_under_faults": {
+        "baseline_plain_create": {
+          "duplicate_effects": 28,
+          "logical_tasks": 216,
+          "retries": 80,
+          "task_records": 244
+        },
+        "slice1_keyed_per_signal": {
+          "duplicate_effects": 0,
+          "logical_tasks": 144,
+          "retries": 60,
+          "task_records": 144
+        },
+        "slice5_full_path": {
+          "audited": 229,
+          "crashes_resumed": 9,
+          "dead_lettered": 0,
+          "decisions": 229,
+          "duplicate_effects": 0,
+          "duplicate_task_records": 0,
+          "ops": 211,
+          "replan_same_hash": true,
+          "task_records": 84
+        }
+      },
+      "lanes": {
+        "baseline": {
+          "alerted_when_label_not_alert": 45,
+          "alerts_to_unavailable_rep": 25,
+          "decisions": 226,
+          "duplicate_open_tasks": 139,
+          "exact": 72,
+          "exact_rate": 0.3186,
+          "high_alerts_over_budget": 12,
+          "high_total": 48,
+          "max_alerts_one_rep_day": 6,
+          "missed_high": 16,
+          "missing_keys": 0,
+          "new_tasks": 216,
+          "rep_days_over_budget_normal": 30,
+          "review_items": 4,
+          "same_account_two_reps": 28,
+          "wrong_owner_alerts": 48
+        },
+        "slice1": {
+          "alerted_when_label_not_alert": 2,
+          "alerts_to_unavailable_rep": 16,
+          "decisions": 226,
+          "duplicate_open_tasks": 79,
+          "exact": 108,
+          "exact_rate": 0.4779,
+          "high_alerts_over_budget": 0,
+          "high_total": 48,
+          "max_alerts_one_rep_day": 3,
+          "missed_high": 15,
+          "missing_keys": 0,
+          "new_tasks": 144,
+          "rep_days_over_budget_normal": 0,
+          "review_items": 48,
+          "same_account_two_reps": 3,
+          "wrong_owner_alerts": 40
+        },
+        "slice5": {
+          "alerted_when_label_not_alert": 0,
+          "alerts_to_unavailable_rep": 0,
+          "decisions": 226,
+          "duplicate_open_tasks": 2,
+          "exact": 226,
+          "exact_rate": 1.0,
+          "high_alerts_over_budget": 2,
+          "high_total": 48,
+          "max_alerts_one_rep_day": 3,
+          "missed_high": 0,
+          "missing_keys": 0,
+          "new_tasks": 84,
+          "rep_days_over_budget_normal": 0,
+          "review_items": 22,
+          "same_account_two_reps": 2,
+          "wrong_owner_alerts": 0
+        }
+      },
+      "replay": {
+        "decisions_with_snapshot": 194,
+        "identical": 194
+      },
+      "rerun_identical": true
+    },
+    "edge": {
+      "deferral_finals": {
+        "labelled": 1,
+        "match": 1
+      },
+      "execution_under_faults": {
+        "baseline_plain_create": {
+          "duplicate_effects": 4,
+          "logical_tasks": 28,
+          "retries": 16,
+          "task_records": 32
+        },
+        "slice1_keyed_per_signal": {
+          "duplicate_effects": 0,
+          "logical_tasks": 17,
+          "retries": 12,
+          "task_records": 17
+        },
+        "slice5_full_path": {
+          "audited": 31,
+          "crashes_resumed": 0,
+          "dead_lettered": 0,
+          "decisions": 31,
+          "duplicate_effects": 0,
+          "duplicate_task_records": 0,
+          "ops": 23,
+          "replan_same_hash": true,
+          "task_records": 11
+        }
+      },
+      "lanes": {
+        "baseline": {
+          "alerted_when_label_not_alert": 10,
+          "alerts_to_unavailable_rep": 6,
+          "decisions": 30,
+          "duplicate_open_tasks": 15,
+          "exact": 9,
+          "exact_rate": 0.3,
+          "high_alerts_over_budget": 3,
+          "high_total": 7,
+          "max_alerts_one_rep_day": 4,
+          "missed_high": 4,
+          "missing_keys": 0,
+          "new_tasks": 28,
+          "rep_days_over_budget_normal": 5,
+          "review_items": 1,
+          "same_account_two_reps": 2,
+          "wrong_owner_alerts": 4
+        },
+        "slice1": {
+          "alerted_when_label_not_alert": 2,
+          "alerts_to_unavailable_rep": 3,
+          "decisions": 30,
+          "duplicate_open_tasks": 9,
+          "exact": 15,
+          "exact_rate": 0.5,
+          "high_alerts_over_budget": 0,
+          "high_total": 7,
+          "max_alerts_one_rep_day": 2,
+          "missed_high": 2,
+          "missing_keys": 0,
+          "new_tasks": 17,
+          "rep_days_over_budget_normal": 0,
+          "review_items": 9,
+          "same_account_two_reps": 1,
+          "wrong_owner_alerts": 4
+        },
+        "slice5": {
+          "alerted_when_label_not_alert": 0,
+          "alerts_to_unavailable_rep": 0,
+          "decisions": 30,
+          "duplicate_open_tasks": 2,
+          "exact": 30,
+          "exact_rate": 1.0,
+          "high_alerts_over_budget": 1,
+          "high_total": 7,
+          "max_alerts_one_rep_day": 2,
+          "missed_high": 0,
+          "missing_keys": 0,
+          "new_tasks": 10,
+          "rep_days_over_budget_normal": 0,
+          "review_items": 8,
+          "same_account_two_reps": 2,
+          "wrong_owner_alerts": 0
+        }
+      },
+      "replay": {
+        "decisions_with_snapshot": 27,
+        "identical": 27
+      },
+      "rerun_identical": true
+    },
+    "heldout": {
+      "deferral_finals": {
+        "labelled": 4,
+        "match": 4
+      },
+      "execution_under_faults": {
+        "baseline_plain_create": {
+          "duplicate_effects": 32,
+          "logical_tasks": 233,
+          "retries": 86,
+          "task_records": 265
+        },
+        "slice1_keyed_per_signal": {
+          "duplicate_effects": 0,
+          "logical_tasks": 144,
+          "retries": 60,
+          "task_records": 144
+        },
+        "slice5_full_path": {
+          "audited": 264,
+          "crashes_resumed": 4,
+          "dead_lettered": 0,
+          "decisions": 264,
+          "duplicate_effects": 0,
+          "duplicate_task_records": 0,
+          "ops": 216,
+          "replan_same_hash": true,
+          "task_records": 92
+        }
+      },
+      "lanes": {
+        "baseline": {
+          "alerted_when_label_not_alert": 53,
+          "alerts_to_unavailable_rep": 59,
+          "decisions": 260,
+          "duplicate_open_tasks": 146,
+          "exact": 88,
+          "exact_rate": 0.3385,
+          "high_alerts_over_budget": 18,
+          "high_total": 53,
+          "max_alerts_one_rep_day": 10,
+          "missed_high": 27,
+          "missing_keys": 0,
+          "new_tasks": 233,
+          "rep_days_over_budget_normal": 31,
+          "review_items": 22,
+          "same_account_two_reps": 10,
+          "wrong_owner_alerts": 61
+        },
+        "slice1": {
+          "alerted_when_label_not_alert": 9,
+          "alerts_to_unavailable_rep": 28,
+          "decisions": 260,
+          "duplicate_open_tasks": 71,
+          "exact": 129,
+          "exact_rate": 0.4962,
+          "high_alerts_over_budget": 0,
+          "high_total": 53,
+          "max_alerts_one_rep_day": 3,
+          "missed_high": 25,
+          "missing_keys": 0,
+          "new_tasks": 144,
+          "rep_days_over_budget_normal": 0,
+          "review_items": 78,
+          "same_account_two_reps": 0,
+          "wrong_owner_alerts": 37
+        },
+        "slice5": {
+          "alerted_when_label_not_alert": 0,
+          "alerts_to_unavailable_rep": 0,
+          "decisions": 260,
+          "duplicate_open_tasks": 4,
+          "exact": 260,
+          "exact_rate": 1.0,
+          "high_alerts_over_budget": 2,
+          "high_total": 53,
+          "max_alerts_one_rep_day": 4,
+          "missed_high": 0,
+          "missing_keys": 0,
+          "new_tasks": 92,
+          "rep_days_over_budget_normal": 0,
+          "review_items": 42,
+          "same_account_two_reps": 4,
+          "wrong_owner_alerts": 0
+        }
+      },
+      "replay": {
+        "decisions_with_snapshot": 226,
+        "identical": 226
+      },
+      "rerun_identical": true
+    }
+  }
+}

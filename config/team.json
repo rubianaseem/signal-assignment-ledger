@@ -1,0 +1,55 @@
+{
+  "version": "team.sample.v1",
+  "reps": [
+    {
+      "id": "rep_amara",
+      "name": "Amara Okafor (example)",
+      "active": true,
+      "daily_alert_budget": 2,
+      "backup": "rep_ben",
+      "ooo": [
+        {
+          "from": "2026-12-09",
+          "to": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "rep_ben",
+      "name": "Ben Hartley (example)",
+      "active": true,
+      "daily_alert_budget": 2,
+      "backup": "rep_amara",
+      "ooo": [
+        {
+          "from": "2026-12-10",
+          "to": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "rep_isla",
+      "name": "Isla Grant (example)",
+      "active": true,
+      "daily_alert_budget": 2,
+      "backup": "rep_ben",
+      "ooo": []
+    },
+    {
+      "id": "rep_dev",
+      "name": "Dev Raman (example)",
+      "active": true,
+      "daily_alert_budget": 1,
+      "backup": "rep_isla",
+      "ooo": []
+    },
+    {
+      "id": "rep_farid",
+      "name": "Farid Haddad (example, left)",
+      "active": false,
+      "daily_alert_budget": 0,
+      "backup": "",
+      "ooo": []
+    }
+  ]
+}

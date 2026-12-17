@@ -1,0 +1,119 @@
+{
+  "alerts": {
+    "rep_amara|2026-12-07": 2,
+    "rep_ben|2026-12-07": 1,
+    "rep_dev|2026-12-07": 2,
+    "rep_isla|2026-12-07": 1
+  },
+  "days": [
+    "2026-12-07"
+  ],
+  "deferred": [
+    {
+      "event": {
+        "_row": 14,
+        "account_id": "e-13",
+        "event_id": "x28",
+        "evidence_event_ids": [
+          "src-x28"
+        ],
+        "priority": "normal",
+        "received_at": "2026-12-07T09:20:00Z",
+        "score": 80.0,
+        "signal_type": "pricing_page",
+        "ts": "2026-12-07T09:20:00Z"
+      },
+      "since": "2026-12-07"
+    }
+  ],
+  "last": {
+    "rep_amara": [
+      "2026-12-07",
+      4
+    ],
+    "rep_ben": [
+      "2026-12-07",
+      2
+    ],
+    "rep_dev": [
+      "2026-12-07",
+      6
+    ],
+    "rep_isla": [
+      "2026-12-07",
+      3
+    ]
+  },
+  "open_tasks": {
+    "e-01": {
+      "assignee": "rep_amara",
+      "opened_on": "2026-12-07",
+      "task_key": "tsk-c2e1cc52fa4fd719"
+    },
+    "e-03": {
+      "assignee": "rep_ben",
+      "opened_on": "2026-12-05",
+      "task_key": "task-pre-e-03"
+    },
+    "e-05": {
+      "assignee": "rep_ben",
+      "opened_on": "2026-12-07",
+      "task_key": "tsk-89d4481d8582c0c2"
+    },
+    "e-06": {
+      "assignee": "rep_isla",
+      "opened_on": "2026-12-07",
+      "task_key": "tsk-d26b1b85be046c08"
+    },
+    "e-08": {
+      "assignee": "rep_amara",
+      "opened_on": "2026-12-07",
+      "task_key": "tsk-7e4fef14027bc798"
+    },
+    "e-09": {
+      "assignee": "rep_dev",
+      "opened_on": "2026-12-07",
+      "task_key": "tsk-ba307de2be2af7a3"
+    },
+    "e-14": {
+      "assignee": "rep_dev",
+      "opened_on": "2026-12-07",
+      "task_key": "tsk-b0ea3bef94671b99"
+    }
+  },
+  "seen_content": [
+    "[\"e-01\",\"pricing_page\",[\"src-x01\"]]",
+    "[\"e-01\",\"webinar\",[\"src-x10\"]]",
+    "[\"e-02\",\"pricing_page\",[\"src-x02\"]]",
+    "[\"e-03\",\"pricing_page\",[\"src-x09\"]]",
+    "[\"e-04\",\"pricing_page\",[\"src-x03\"]]",
+    "[\"e-05\",\"pricing_page\",[\"src-x04\"]]",
+    "[\"e-06\",\"pricing_page\",[\"src-x05\"]]",
+    "[\"e-06\",\"pricing_page\",[\"src-x13\"]]",
+    "[\"e-07\",\"pricing_page\",[\"src-x06\"]]",
+    "[\"e-08\",\"pricing_page\",[\"src-x07\"]]",
+    "[\"e-09\",\"pricing_page\",[\"src-x11\"]]",
+    "[\"e-10\",\"pricing_page\",[\"src-x08\"]]",
+    "[\"e-11\",\"pricing_page\",[\"src-x12\"]]",
+    "[\"e-13\",\"pricing_page\",[\"src-x28\"]]",
+    "[\"e-14\",\"pricing_page\",[\"src-x29\"]]"
+  ],
+  "seen_ids": [
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07",
+    "x08",
+    "x09",
+    "x10",
+    "x11",
+    "x12",
+    "x13",
+    "x28",
+    "x29"
+  ],
+  "seq": 6
+}

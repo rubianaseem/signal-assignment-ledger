@@ -1,0 +1,9 @@
+{
+  "_note": "When the CRM owner/account export was taken. Planning refuses if the latest export is older than max_snapshot_age_hours.",
+  "exports": [
+    "2026-12-07T06:00:00Z",
+    "2026-12-08T06:00:00Z",
+    "2026-12-09T06:00:00Z",
+    "2026-12-10T06:00:00Z"
+  ]
+}

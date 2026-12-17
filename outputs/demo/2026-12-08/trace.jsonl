@@ -1,0 +1,5 @@
+{"account":"e-13","action":"alert","assignee":"rep_dev","day":"2026-12-08","decision_key":"x28","note_sha":"","reason":"crm_owner","steps_n":1}
+{"account":"e-01","action":"drop","assignee":"","day":"2026-12-08","decision_key":"x01@2026-12-08T07:00:00Z","note_sha":"","reason":"duplicate_event_id","steps_n":1}
+{"account":"e-08","action":"merge","assignee":"rep_amara","day":"2026-12-08","decision_key":"x14","note_sha":"","reason":"open_task_exists","steps_n":3}
+{"account":"e-09","action":"merge","assignee":"rep_dev","day":"2026-12-08","decision_key":"x15","note_sha":"","reason":"open_task_exists","steps_n":2}
+{"account":"e-12","action":"review","assignee":"","day":"2026-12-08","decision_key":"x16","note_sha":"","reason":"owner_inactive","steps_n":2}

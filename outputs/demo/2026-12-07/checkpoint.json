@@ -1,0 +1,55 @@
+{
+  "done": {
+    "op-5b0127f24429": {
+      "crm_id": "crm-00007",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-7d85245a6b8d": {
+      "crm_id": "crm-00006",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-90c7a57ba778": {
+      "crm_id": "crm-00001",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-95c08a1ea3b3": {
+      "crm_id": "crm-00008",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-a6ffcf90054a": {
+      "crm_id": "crm-00004",
+      "deduplicated": true,
+      "status": "ok"
+    },
+    "op-c0453b8a3992": {
+      "crm_id": "crm-00002",
+      "deduplicated": true,
+      "status": "ok"
+    },
+    "op-cc85f1f9626e": {
+      "crm_id": "crm-00003",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-d769841b7c96": {
+      "crm_id": "crm-00005",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-e3ecb0825258": {
+      "crm_id": "crm-00009",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-e9b4e63d8265": {
+      "crm_id": "crm-00010",
+      "deduplicated": false,
+      "status": "ok"
+    }
+  },
+  "plan_sha256": "d4f14ce2f6504ded394833216c9dbf40e42997cecfd8f2b5e07ad6aafeb50a1b"
+}

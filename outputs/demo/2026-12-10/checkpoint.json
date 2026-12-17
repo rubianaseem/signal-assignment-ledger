@@ -1,0 +1,15 @@
+{
+  "done": {
+    "op-7edc02da093b": {
+      "crm_id": "crm-00019",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-c584672f09f6": {
+      "crm_id": "crm-00018",
+      "deduplicated": false,
+      "status": "ok"
+    }
+  },
+  "plan_sha256": "76f6f9345ab0f77e1144df1062db846c7a0fffd19c1e1c00f43ce8d647e5a705"
+}

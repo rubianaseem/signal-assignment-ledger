@@ -1,0 +1,35 @@
+{
+  "held": [],
+  "review": [
+    {
+      "account_id": "e-03",
+      "decision_key": "x21",
+      "priority": "normal",
+      "reason": "owner_unavailable",
+      "steps": [
+        "CRM owner rep_ben",
+        "rep_ben is out of office today",
+        "backup rep_amara unavailable"
+      ]
+    },
+    {
+      "account_id": "e-10",
+      "decision_key": "x22",
+      "priority": "normal",
+      "reason": "owner_inactive",
+      "steps": [
+        "named account list: rep_farid (effective 2026-11-01 to open)",
+        "named owner rep_farid is inactive or unknown"
+      ]
+    },
+    {
+      "account_id": "e_09",
+      "decision_key": "x26",
+      "priority": "high",
+      "reason": "unknown_account",
+      "steps": [
+        "account e_09 not in the CRM snapshot; replay by event id once it exists"
+      ]
+    }
+  ]
+}

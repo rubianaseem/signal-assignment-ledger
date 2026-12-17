@@ -1,0 +1,53 @@
+{
+  "day": "2026-12-10",
+  "ops": [
+    {
+      "decision_key": "x23",
+      "group": "tasks",
+      "idempotency_key": "c584672f09f63988fa83d0e3387b950e17d0df02fb13d9bc98d0bbb88e6861d6",
+      "op_id": "op-c584672f09f6",
+      "op_key": "append|tsk-c377cdac121d4128|x23",
+      "payload": {
+        "account_id": "e-08",
+        "event_id": "x23",
+        "evidence_event_ids": [
+          "src-x23"
+        ],
+        "external": false,
+        "owner_id": "rep_isla",
+        "task_key": "tsk-c377cdac121d4128"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "x23",
+        "src-x23"
+      ],
+      "type": "append_task_evidence"
+    },
+    {
+      "decision_key": "x24",
+      "group": "tasks",
+      "idempotency_key": "7edc02da093b2a4772dadcd586a3631f64f0ff5c97d485195c457c69b8502da8",
+      "op_id": "op-7edc02da093b",
+      "op_key": "append|tsk-ba307de2be2af7a3|x24",
+      "payload": {
+        "account_id": "e-09",
+        "event_id": "x24",
+        "evidence_event_ids": [
+          "src-x24"
+        ],
+        "external": false,
+        "owner_id": "rep_dev",
+        "task_key": "tsk-ba307de2be2af7a3"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "x24",
+        "src-x24"
+      ],
+      "type": "append_task_evidence"
+    }
+  ],
+  "policy_version": "routing_policy.v1",
+  "run_id": "sal-2026-12-10"
+}

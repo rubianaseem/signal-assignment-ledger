@@ -1,0 +1,9 @@
+{
+  "version": "routing_policy.v1",
+  "lookback_days": 7,
+  "open_task_window_days": 5,
+  "max_defer_days": 2,
+  "hierarchy_conflict": "review",
+  "max_snapshot_age_hours": 24,
+  "_note": "hierarchy_conflict: review | parent_wins | child_wins. v1 ships review; which side wins is a business call."
+}

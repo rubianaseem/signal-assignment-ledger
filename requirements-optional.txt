@@ -1,0 +1,2 @@
+# Optional: Claude labels for rep replies (python agent.py classify-replies) when ANTHROPIC_API_KEY is set.
+anthropic>=0.40

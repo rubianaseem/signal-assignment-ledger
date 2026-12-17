@@ -1,0 +1,13 @@
+{
+  "held": [
+    {
+      "account_id": "e-11",
+      "from_owner": "",
+      "item_id": "owner:e-11",
+      "op_id": "op-e525fd5577ad",
+      "to_owner": "rep_dev",
+      "why": "territory_assignment"
+    }
+  ],
+  "review": []
+}

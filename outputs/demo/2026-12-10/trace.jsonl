@@ -1,0 +1,7 @@
+{"account":"e-03","action":"review","assignee":"","day":"2026-12-10","decision_key":"x21","note_sha":"","reason":"owner_unavailable","steps_n":3}
+{"account":"e-10","action":"review","assignee":"","day":"2026-12-10","decision_key":"x22","note_sha":"","reason":"owner_inactive","steps_n":2}
+{"account":"e-08","action":"merge","assignee":"rep_isla","day":"2026-12-10","decision_key":"x23","note_sha":"","reason":"open_task_exists","steps_n":2}
+{"account":"e-09","action":"merge","assignee":"rep_dev","day":"2026-12-10","decision_key":"x24","note_sha":"","reason":"open_task_exists","steps_n":2}
+{"account":"e-12","action":"drop","assignee":"","day":"2026-12-10","decision_key":"x25","note_sha":"","reason":"stale","steps_n":1}
+{"account":"e_09","action":"dead_letter","assignee":"","day":"2026-12-10","decision_key":"x26","note_sha":"","reason":"unknown_account","steps_n":1}
+{"account":"e-09","action":"drop","assignee":"","day":"2026-12-10","decision_key":"x27","note_sha":"","reason":"duplicate_content","steps_n":1}

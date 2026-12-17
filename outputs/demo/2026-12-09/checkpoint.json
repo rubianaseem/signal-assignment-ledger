@@ -1,0 +1,25 @@
+{
+  "done": {
+    "op-bfaa79473a88": {
+      "crm_id": "crm-00014",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-c0651b29c225": {
+      "crm_id": "crm-00017",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-d91a7b3ce114": {
+      "crm_id": "crm-00015",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-dd9713e31ea5": {
+      "crm_id": "crm-00016",
+      "deduplicated": false,
+      "status": "ok"
+    }
+  },
+  "plan_sha256": "a40b7cc98ebb32f579c6ca08cb88a2c237ac293ef1cec312298af91ccec00a65"
+}

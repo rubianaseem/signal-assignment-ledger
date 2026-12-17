@@ -1,0 +1,4 @@
+{"account":"e-01","action":"alert","assignee":"rep_ben","day":"2026-12-09","decision_key":"x17","note_sha":"pii_e4198569fcc699cc","reason":"ooo_cover","steps_n":4}
+{"account":"e-08","action":"alert","assignee":"rep_isla","day":"2026-12-09","decision_key":"x18","note_sha":"","reason":"crm_owner","steps_n":2}
+{"account":"e-06","action":"merge","assignee":"rep_isla","day":"2026-12-09","decision_key":"x19","note_sha":"","reason":"open_task_exists","steps_n":2}
+{"account":"e-11","action":"alert","assignee":"rep_dev","day":"2026-12-09","decision_key":"x20","note_sha":"pii_93c1c4cfad159f70","reason":"territory:terr.v2:rule2","steps_n":2}

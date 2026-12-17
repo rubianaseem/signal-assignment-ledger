@@ -1,0 +1,15 @@
+account_id,name,parent_id,owner_id,region,segment
+e-01,Northwind Freight (synthetic),,rep_amara,UKI,mid_market
+e-02,Bluefin Analytics (synthetic),,rep_farid,UKI,mid_market
+e-03,Harbour Health Group (synthetic),,rep_ben,UKI,mid_market
+e-04,Harbour Health Scotland (synthetic),e-03,rep_isla,UKI,mid_market
+e-05,Harbour Health Wales (synthetic),e-03,,UKI,mid_market
+e-06,Kestrel Robotics (synthetic),,,UKI,mid_market
+e-07,Juniper Foods APAC (synthetic),,,APAC,mid_market
+e-08,Quarry Logistics (synthetic),,rep_isla,UKI,mid_market
+e-09,Lumen Labs Inc (synthetic),,rep_dev,NA,mid_market
+e-10,Copperleaf Insurance (synthetic),,rep_ben,UKI,mid_market
+e-11,Ridgeway Energy US (synthetic),,,NA,mid_market
+e-12,Northwind Freight Ireland (synthetic),e-01,rep_farid,UKI,mid_market
+e-13,Sablebay Retail US (synthetic),,rep_dev,NA,mid_market
+e-14,Tidewell Analytics US (synthetic),,rep_dev,NA,mid_market

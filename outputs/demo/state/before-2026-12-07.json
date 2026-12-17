@@ -1,0 +1,21 @@
+{
+  "alerts": {},
+  "days": [],
+  "deferred": [],
+  "last": {},
+  "open_tasks": {
+    "e-01": {
+      "assignee": "rep_amara",
+      "opened_on": "2026-11-20",
+      "task_key": "task-pre-e-01"
+    },
+    "e-03": {
+      "assignee": "rep_ben",
+      "opened_on": "2026-12-05",
+      "task_key": "task-pre-e-03"
+    }
+  },
+  "seen_content": [],
+  "seen_ids": [],
+  "seq": 0
+}
