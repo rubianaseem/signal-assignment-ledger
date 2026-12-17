@@ -1,0 +1,69 @@
+{
+  "versions": [
+    {
+      "version": "terr.v1",
+      "effective_from": "2026-10-01",
+      "rules": [
+        {
+          "order": 1,
+          "match": {
+            "region": "UKI"
+          },
+          "pool": [
+            "rep_ben",
+            "rep_isla"
+          ]
+        },
+        {
+          "order": 2,
+          "match": {
+            "region": "NA"
+          },
+          "pool": [
+            "rep_dev"
+          ]
+        },
+        {
+          "order": 99,
+          "match": {},
+          "pool": [
+            "review"
+          ]
+        }
+      ]
+    },
+    {
+      "version": "terr.v2",
+      "effective_from": "2026-12-09",
+      "rules": [
+        {
+          "order": 1,
+          "match": {
+            "region": "UKI"
+          },
+          "pool": [
+            "rep_isla",
+            "rep_ben"
+          ]
+        },
+        {
+          "order": 2,
+          "match": {
+            "region": "NA"
+          },
+          "pool": [
+            "rep_dev",
+            "rep_isla"
+          ]
+        },
+        {
+          "order": 99,
+          "match": {},
+          "pool": [
+            "review"
+          ]
+        }
+      ]
+    }
+  ]
+}

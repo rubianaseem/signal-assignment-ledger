@@ -1,0 +1,15 @@
+account_id,name,parent_id,owner_id,region,segment
+e-01,Edge 01 (synthetic),,rep_amara,UKI,mid_market
+e-02,Edge 02 (synthetic),,rep_farid,UKI,mid_market
+e-03,Edge 03 (synthetic),,rep_ben,UKI,mid_market
+e-04,Edge 04 (synthetic),e-03,rep_isla,UKI,mid_market
+e-05,Edge 05 (synthetic),e-03,,UKI,mid_market
+e-06,Edge 06 (synthetic),,,UKI,mid_market
+e-07,Edge 07 (synthetic),,,APAC,mid_market
+e-08,Edge 08 (synthetic),,rep_isla,UKI,mid_market
+e-09,Edge 09 (synthetic),,rep_dev,NA,mid_market
+e-10,Edge 10 (synthetic),,rep_ben,UKI,mid_market
+e-11,Edge 11 (synthetic),,,NA,mid_market
+e-12,Edge 12 (synthetic),e-01,rep_farid,UKI,mid_market
+e-13,Edge 13 (synthetic),,rep_dev,NA,mid_market
+e-14,Edge 14 (synthetic),,rep_dev,NA,mid_market

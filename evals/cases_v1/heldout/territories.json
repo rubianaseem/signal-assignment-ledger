@@ -1,0 +1,139 @@
+{
+  "versions": [
+    {
+      "version": "terr.v1",
+      "effective_from": "2026-09-17",
+      "rules": [
+        {
+          "order": 1,
+          "match": {
+            "region": "UKI",
+            "segment": "enterprise"
+          },
+          "pool": [
+            "rep_amara"
+          ]
+        },
+        {
+          "order": 2,
+          "match": {
+            "region": "UKI"
+          },
+          "pool": [
+            "rep_ben",
+            "rep_isla"
+          ]
+        },
+        {
+          "order": 3,
+          "match": {
+            "region": "DACH"
+          },
+          "pool": [
+            "rep_chloe"
+          ]
+        },
+        {
+          "order": 4,
+          "match": {
+            "region": "NA",
+            "segment": "enterprise"
+          },
+          "pool": [
+            "rep_dev"
+          ]
+        },
+        {
+          "order": 5,
+          "match": {
+            "region": "NA"
+          },
+          "pool": [
+            "rep_elena",
+            "rep_dev"
+          ]
+        },
+        {
+          "order": 99,
+          "match": {},
+          "pool": [
+            "review"
+          ]
+        }
+      ]
+    },
+    {
+      "version": "terr.v2",
+      "effective_from": "2026-11-21",
+      "rules": [
+        {
+          "order": 1,
+          "match": {
+            "region": "UKI",
+            "segment": "enterprise"
+          },
+          "pool": [
+            "rep_amara"
+          ]
+        },
+        {
+          "order": 2,
+          "match": {
+            "region": "UKI"
+          },
+          "pool": [
+            "rep_ben",
+            "rep_isla"
+          ]
+        },
+        {
+          "order": 3,
+          "match": {
+            "region": "DACH",
+            "segment": "enterprise"
+          },
+          "pool": [
+            "rep_chloe"
+          ]
+        },
+        {
+          "order": 4,
+          "match": {
+            "region": "DACH"
+          },
+          "pool": [
+            "rep_gita",
+            "rep_chloe"
+          ]
+        },
+        {
+          "order": 5,
+          "match": {
+            "region": "NA",
+            "segment": "enterprise"
+          },
+          "pool": [
+            "rep_dev"
+          ]
+        },
+        {
+          "order": 6,
+          "match": {
+            "region": "NA"
+          },
+          "pool": [
+            "rep_elena",
+            "rep_dev"
+          ]
+        },
+        {
+          "order": 99,
+          "match": {},
+          "pool": [
+            "review"
+          ]
+        }
+      ]
+    }
+  ]
+}

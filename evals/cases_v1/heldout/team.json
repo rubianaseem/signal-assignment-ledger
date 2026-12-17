@@ -1,0 +1,94 @@
+{
+  "version": "team.cases_v1.s29",
+  "reps": [
+    {
+      "id": "rep_amara",
+      "name": "Amara Okafor (example)",
+      "active": true,
+      "daily_alert_budget": 2,
+      "backup": "rep_ben",
+      "ooo": [
+        [
+          "2026-11-25",
+          "2026-11-29"
+        ]
+      ]
+    },
+    {
+      "id": "rep_ben",
+      "name": "Ben Hartley (example)",
+      "active": true,
+      "daily_alert_budget": 3,
+      "backup": "rep_isla",
+      "ooo": []
+    },
+    {
+      "id": "rep_isla",
+      "name": "Isla Grant (example)",
+      "active": true,
+      "daily_alert_budget": 2,
+      "backup": "rep_ben",
+      "ooo": [
+        [
+          "2026-11-22",
+          "2026-11-25"
+        ]
+      ]
+    },
+    {
+      "id": "rep_chloe",
+      "name": "Chloe Martin (example)",
+      "active": true,
+      "daily_alert_budget": 2,
+      "backup": "rep_gita",
+      "ooo": []
+    },
+    {
+      "id": "rep_gita",
+      "name": "Gita Weber (example)",
+      "active": true,
+      "daily_alert_budget": 2,
+      "backup": "rep_chloe",
+      "ooo": [
+        [
+          "2026-11-27",
+          "2026-11-28"
+        ]
+      ]
+    },
+    {
+      "id": "rep_dev",
+      "name": "Dev Raman (example)",
+      "active": true,
+      "daily_alert_budget": 3,
+      "backup": "rep_elena",
+      "ooo": [
+        [
+          "2026-11-18",
+          "2026-11-20"
+        ]
+      ]
+    },
+    {
+      "id": "rep_elena",
+      "name": "Elena Rossi (example)",
+      "active": true,
+      "daily_alert_budget": 2,
+      "backup": "rep_dev",
+      "ooo": [
+        [
+          "2026-11-19",
+          "2026-11-19"
+        ]
+      ]
+    },
+    {
+      "id": "rep_farid",
+      "name": "Farid Haddad (example, left the team)",
+      "active": false,
+      "daily_alert_budget": 0,
+      "backup": "",
+      "ooo": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "version": "routing_policy.v1",
+  "lookback_days": 7,
+  "open_task_window_days": 5,
+  "max_defer_days": 2,
+  "hierarchy_conflict": "review"
+}
